@@ -1700,32 +1700,38 @@
     "status": "final"
   },
   "401910048": {
-    "actual_winner": null,
+    "actual_winner": "Chicago Bulls",
+    "away_score": 107.0,
     "away_team": "Indiana Pacers",
-    "correct": null,
+    "checked_at": "2026-11-29T03:39:42.754617+00:00",
+    "correct": true,
     "estimated_probability": 0.6371,
     "game_id": "401910048",
     "game_time": "2026-11-29T01:00Z",
+    "home_score": 108.0,
     "home_team": "Chicago Bulls",
     "model": "recency-weighted-v2",
     "predicted_margin_home": 6.47,
     "predicted_winner": "Chicago Bulls",
     "saved_at": "2026-11-28T11:16:36.256780+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401910049": {
-    "actual_winner": null,
+    "actual_winner": "Milwaukee Bucks",
+    "away_score": 111.0,
     "away_team": "Oklahoma City Thunder",
-    "correct": null,
+    "checked_at": "2026-11-29T03:39:42.754617+00:00",
+    "correct": false,
     "estimated_probability": 0.572,
     "game_id": "401910049",
     "game_time": "2026-11-29T01:00Z",
+    "home_score": 119.0,
     "home_team": "Milwaukee Bucks",
     "model": "recency-weighted-v2",
     "predicted_margin_home": -3.33,
     "predicted_winner": "Oklahoma City Thunder",
     "saved_at": "2026-11-28T11:16:36.256793+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401910050": {
     "actual_winner": null,
