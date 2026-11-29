@@ -1666,18 +1666,21 @@
     "status": "final"
   },
   "401910046": {
-    "actual_winner": null,
+    "actual_winner": "Orlando Magic",
+    "away_score": 116.0,
     "away_team": "Orlando Magic",
-    "correct": null,
+    "checked_at": "2026-11-29T01:31:36.868769+00:00",
+    "correct": false,
     "estimated_probability": 0.5146,
     "game_id": "401910046",
     "game_time": "2026-11-28T22:00Z",
+    "home_score": 91.0,
     "home_team": "Washington Wizards",
     "model": "recency-weighted-v2",
     "predicted_margin_home": 0.67,
     "predicted_winner": "Washington Wizards",
     "saved_at": "2026-11-28T11:16:36.256741+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401910047": {
     "actual_winner": null,
