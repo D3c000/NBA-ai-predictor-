@@ -1734,17 +1734,20 @@
     "status": "final"
   },
   "401910050": {
-    "actual_winner": null,
+    "actual_winner": "Houston Rockets",
+    "away_score": 93.0,
     "away_team": "Philadelphia 76ers",
-    "correct": null,
+    "checked_at": "2026-11-29T04:46:40.012200+00:00",
+    "correct": true,
     "estimated_probability": 0.5701,
     "game_id": "401910050",
     "game_time": "2026-11-29T01:30Z",
+    "home_score": 131.0,
     "home_team": "Houston Rockets",
     "model": "recency-weighted-v2",
     "predicted_margin_home": 3.25,
     "predicted_winner": "Houston Rockets",
     "saved_at": "2026-11-28T11:16:36.256804+00:00",
-    "status": "pending"
+    "status": "final"
   }
 }
