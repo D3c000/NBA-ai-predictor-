@@ -1751,32 +1751,38 @@
     "status": "final"
   },
   "401910051": {
-    "actual_winner": null,
+    "actual_winner": "Los Angeles Lakers",
+    "away_score": 103.0,
     "away_team": "Los Angeles Lakers",
-    "correct": null,
+    "checked_at": "2026-11-29T23:28:00.520135+00:00",
+    "correct": false,
     "estimated_probability": 0.5927,
     "game_id": "401910051",
     "game_time": "2026-11-29T21:00Z",
+    "home_score": 95.0,
     "home_team": "Memphis Grizzlies",
     "model": "recency-weighted-v2",
     "predicted_margin_home": 4.31,
     "predicted_winner": "Memphis Grizzlies",
     "saved_at": "2026-11-29T11:19:32.575220+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401910052": {
-    "actual_winner": null,
+    "actual_winner": "San Antonio Spurs",
+    "away_score": 105.0,
     "away_team": "Boston Celtics",
-    "correct": null,
+    "checked_at": "2026-11-29T23:28:00.520135+00:00",
+    "correct": true,
     "estimated_probability": 0.5749,
     "game_id": "401910052",
     "game_time": "2026-11-29T21:00Z",
+    "home_score": 126.0,
     "home_team": "San Antonio Spurs",
     "model": "recency-weighted-v2",
     "predicted_margin_home": 3.47,
     "predicted_winner": "San Antonio Spurs",
     "saved_at": "2026-11-29T11:19:32.575232+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401910055": {
     "actual_winner": null,
