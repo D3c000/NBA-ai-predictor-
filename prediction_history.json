@@ -1683,18 +1683,21 @@
     "status": "final"
   },
   "401910047": {
-    "actual_winner": null,
+    "actual_winner": "Brooklyn Nets",
+    "away_score": 118.0,
     "away_team": "Brooklyn Nets",
-    "correct": null,
+    "checked_at": "2026-11-29T02:37:41.718164+00:00",
+    "correct": false,
     "estimated_probability": 0.5741,
     "game_id": "401910047",
     "game_time": "2026-11-28T23:00Z",
+    "home_score": 116.0,
     "home_team": "Charlotte Hornets",
     "model": "recency-weighted-v2",
     "predicted_margin_home": 3.44,
     "predicted_winner": "Charlotte Hornets",
     "saved_at": "2026-11-28T11:16:36.256766+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401910048": {
     "actual_winner": null,
