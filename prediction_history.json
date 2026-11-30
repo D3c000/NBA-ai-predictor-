@@ -1819,17 +1819,20 @@
     "status": "final"
   },
   "401910060": {
-    "actual_winner": null,
+    "actual_winner": "Minnesota Timberwolves",
+    "away_score": 116.0,
     "away_team": "Minnesota Timberwolves",
-    "correct": null,
+    "checked_at": "2026-11-30T05:18:02.981635+00:00",
+    "correct": true,
     "estimated_probability": 0.6722,
     "game_id": "401910060",
     "game_time": "2026-11-30T02:00Z",
+    "home_score": 98.0,
     "home_team": "Sacramento Kings",
     "model": "recency-weighted-v2",
     "predicted_margin_home": -8.26,
     "predicted_winner": "Minnesota Timberwolves",
     "saved_at": "2026-11-29T11:19:32.575310+00:00",
-    "status": "pending"
+    "status": "final"
   }
 }
