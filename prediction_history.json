@@ -1887,31 +1887,37 @@
     "status": "final"
   },
   "401910064": {
-    "actual_winner": null,
+    "actual_winner": "Houston Rockets",
+    "away_score": 105.0,
     "away_team": "Los Angeles Lakers",
-    "correct": null,
+    "checked_at": "2026-12-01T04:52:47.274498+00:00",
+    "correct": true,
     "estimated_probability": 0.6111,
     "game_id": "401910064",
     "game_time": "2026-12-01T00:30Z",
+    "home_score": 110.0,
     "home_team": "Houston Rockets",
     "model": "recency-weighted-v2",
     "predicted_margin_home": 5.2,
     "predicted_winner": "Houston Rockets",
     "saved_at": "2026-11-30T11:12:17.155316+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401910066": {
-    "actual_winner": null,
+    "actual_winner": "Milwaukee Bucks",
+    "away_score": 125.0,
     "away_team": "San Antonio Spurs",
-    "correct": null,
+    "checked_at": "2026-12-01T04:52:47.274498+00:00",
+    "correct": false,
     "estimated_probability": 0.6641,
     "game_id": "401910066",
     "game_time": "2026-12-01T01:00Z",
+    "home_score": 132.0,
     "home_team": "Milwaukee Bucks",
     "model": "recency-weighted-v2",
     "predicted_margin_home": -7.84,
     "predicted_winner": "San Antonio Spurs",
     "saved_at": "2026-11-30T11:12:17.155342+00:00",
-    "status": "pending"
+    "status": "final"
   }
 }
