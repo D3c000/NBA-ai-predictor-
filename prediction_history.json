@@ -2073,6 +2073,34 @@
     "saved_at": "2026-12-02T11:49:16.044061+00:00",
     "status": "final"
   },
+  "401910086": {
+    "actual_winner": null,
+    "away_team": "Washington Wizards",
+    "correct": null,
+    "estimated_probability": 0.7131,
+    "game_id": "401910086",
+    "game_time": "2026-12-04T00:30Z",
+    "home_team": "Miami Heat",
+    "model": "recency-weighted-v2",
+    "predicted_margin_home": 10.47,
+    "predicted_winner": "Miami Heat",
+    "saved_at": "2026-12-03T13:01:35.906254+00:00",
+    "status": "pending"
+  },
+  "401910087": {
+    "actual_winner": null,
+    "away_team": "Cleveland Cavaliers",
+    "correct": null,
+    "estimated_probability": 0.6586,
+    "game_id": "401910087",
+    "game_time": "2026-12-04T01:00Z",
+    "home_team": "Chicago Bulls",
+    "model": "recency-weighted-v2",
+    "predicted_margin_home": 7.56,
+    "predicted_winner": "Chicago Bulls",
+    "saved_at": "2026-12-03T13:01:35.906280+00:00",
+    "status": "pending"
+  },
   "401910088": {
     "actual_winner": "San Antonio Spurs",
     "away_score": 109.0,
@@ -2089,5 +2117,19 @@
     "predicted_winner": "San Antonio Spurs",
     "saved_at": "2026-12-02T11:49:16.044077+00:00",
     "status": "final"
+  },
+  "401910089": {
+    "actual_winner": null,
+    "away_team": "Utah Jazz",
+    "correct": null,
+    "estimated_probability": 0.6291,
+    "game_id": "401910089",
+    "game_time": "2026-12-04T03:00Z",
+    "home_team": "Portland Trail Blazers",
+    "model": "recency-weighted-v2",
+    "predicted_margin_home": 6.08,
+    "predicted_winner": "Portland Trail Blazers",
+    "saved_at": "2026-12-03T13:01:35.906295+00:00",
+    "status": "pending"
   }
 }
