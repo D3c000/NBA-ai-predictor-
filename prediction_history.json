@@ -2006,18 +2006,21 @@
     "status": "final"
   },
   "401910078": {
-    "actual_winner": null,
+    "actual_winner": "Boston Celtics",
+    "away_score": 99.0,
     "away_team": "Charlotte Hornets",
-    "correct": null,
+    "checked_at": "2026-12-03T03:05:16.037176+00:00",
+    "correct": true,
     "estimated_probability": 0.6439,
     "game_id": "401910078",
     "game_time": "2026-12-03T00:30Z",
+    "home_score": 105.0,
     "home_team": "Boston Celtics",
     "model": "recency-weighted-v2",
     "predicted_margin_home": 6.81,
     "predicted_winner": "Boston Celtics",
     "saved_at": "2026-12-02T11:49:16.043936+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401910082": {
     "actual_winner": null,
