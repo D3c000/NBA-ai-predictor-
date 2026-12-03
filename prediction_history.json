@@ -2023,59 +2023,71 @@
     "status": "final"
   },
   "401910082": {
-    "actual_winner": null,
+    "actual_winner": "Brooklyn Nets",
+    "away_score": 119.0,
     "away_team": "Brooklyn Nets",
-    "correct": null,
+    "checked_at": "2026-12-03T05:24:43.711044+00:00",
+    "correct": false,
     "estimated_probability": 0.6471,
     "game_id": "401910082",
     "game_time": "2026-12-03T01:00Z",
+    "home_score": 111.0,
     "home_team": "Oklahoma City Thunder",
     "model": "recency-weighted-v2",
     "predicted_margin_home": 6.97,
     "predicted_winner": "Oklahoma City Thunder",
     "saved_at": "2026-12-02T11:49:16.044038+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401910083": {
-    "actual_winner": null,
+    "actual_winner": "Phoenix Suns",
+    "away_score": 101.0,
     "away_team": "Sacramento Kings",
-    "correct": null,
+    "checked_at": "2026-12-03T05:24:43.711044+00:00",
+    "correct": true,
     "estimated_probability": 0.6724,
     "game_id": "401910083",
     "game_time": "2026-12-03T02:00Z",
+    "home_score": 116.0,
     "home_team": "Phoenix Suns",
     "model": "recency-weighted-v2",
     "predicted_margin_home": 8.27,
     "predicted_winner": "Phoenix Suns",
     "saved_at": "2026-12-02T11:49:16.044092+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401910085": {
-    "actual_winner": null,
+    "actual_winner": "Indiana Pacers",
+    "away_score": 127.0,
     "away_team": "Indiana Pacers",
-    "correct": null,
+    "checked_at": "2026-12-03T05:24:43.711044+00:00",
+    "correct": false,
     "estimated_probability": 0.6394,
     "game_id": "401910085",
     "game_time": "2026-12-03T01:00Z",
+    "home_score": 119.0,
     "home_team": "Atlanta Hawks",
     "model": "recency-weighted-v2",
     "predicted_margin_home": 6.58,
     "predicted_winner": "Atlanta Hawks",
     "saved_at": "2026-12-02T11:49:16.044061+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401910088": {
-    "actual_winner": null,
+    "actual_winner": "San Antonio Spurs",
+    "away_score": 109.0,
     "away_team": "Toronto Raptors",
-    "correct": null,
+    "checked_at": "2026-12-03T05:24:43.711044+00:00",
+    "correct": true,
     "estimated_probability": 0.6258,
     "game_id": "401910088",
     "game_time": "2026-12-03T01:00Z",
+    "home_score": 120.0,
     "home_team": "San Antonio Spurs",
     "model": "recency-weighted-v2",
     "predicted_margin_home": 5.92,
     "predicted_winner": "San Antonio Spurs",
     "saved_at": "2026-12-02T11:49:16.044077+00:00",
-    "status": "pending"
+    "status": "final"
   }
 }
