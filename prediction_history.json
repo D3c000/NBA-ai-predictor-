@@ -2074,18 +2074,21 @@
     "status": "final"
   },
   "401910086": {
-    "actual_winner": null,
+    "actual_winner": "Miami Heat",
+    "away_score": 121.0,
     "away_team": "Washington Wizards",
-    "correct": null,
+    "checked_at": "2026-12-04T03:28:10.061641+00:00",
+    "correct": true,
     "estimated_probability": 0.7131,
     "game_id": "401910086",
     "game_time": "2026-12-04T00:30Z",
+    "home_score": 125.0,
     "home_team": "Miami Heat",
     "model": "recency-weighted-v2",
     "predicted_margin_home": 10.47,
     "predicted_winner": "Miami Heat",
     "saved_at": "2026-12-03T13:01:35.906254+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401910087": {
     "actual_winner": null,
