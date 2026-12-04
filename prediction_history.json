@@ -2091,18 +2091,21 @@
     "status": "final"
   },
   "401910087": {
-    "actual_winner": null,
+    "actual_winner": "Cleveland Cavaliers",
+    "away_score": 116.0,
     "away_team": "Cleveland Cavaliers",
-    "correct": null,
+    "checked_at": "2026-12-04T04:50:23.397226+00:00",
+    "correct": false,
     "estimated_probability": 0.6586,
     "game_id": "401910087",
     "game_time": "2026-12-04T01:00Z",
+    "home_score": 104.0,
     "home_team": "Chicago Bulls",
     "model": "recency-weighted-v2",
     "predicted_margin_home": 7.56,
     "predicted_winner": "Chicago Bulls",
     "saved_at": "2026-12-03T13:01:35.906280+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401910088": {
     "actual_winner": "San Antonio Spurs",
