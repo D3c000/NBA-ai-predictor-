@@ -425,18 +425,21 @@
     "status": "final"
   },
   "401909452": {
-    "actual_winner": null,
+    "actual_winner": "Boston Celtics",
+    "away_score": 117.0,
     "away_team": "Boston Celtics",
-    "correct": null,
+    "checked_at": "2026-12-06T03:51:30.720662+00:00",
+    "correct": false,
     "estimated_probability": 0.5507,
     "game_id": "401909452",
     "game_time": "2026-12-06T00:30Z",
+    "home_score": 103.0,
     "home_team": "Detroit Pistons",
     "model": "recency-weighted-v2",
     "predicted_margin_home": 2.34,
     "predicted_winner": "Detroit Pistons",
     "saved_at": "2026-12-05T11:25:01.996473+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401909453": {
     "actual_winner": null,
