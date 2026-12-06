@@ -442,18 +442,21 @@
     "status": "final"
   },
   "401909453": {
-    "actual_winner": null,
+    "actual_winner": "Memphis Grizzlies",
+    "away_score": 102.0,
     "away_team": "Memphis Grizzlies",
-    "correct": null,
+    "checked_at": "2026-12-06T05:55:46.063083+00:00",
+    "correct": false,
     "estimated_probability": 0.5668,
     "game_id": "401909453",
     "game_time": "2026-12-06T03:00Z",
+    "home_score": 88.0,
     "home_team": "Portland Trail Blazers",
     "model": "recency-weighted-v2",
     "predicted_margin_home": 3.09,
     "predicted_winner": "Portland Trail Blazers",
     "saved_at": "2026-12-05T11:25:01.996503+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401909949": {
     "actual_winner": "Boston Celtics",
