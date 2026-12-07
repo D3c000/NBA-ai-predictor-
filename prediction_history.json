@@ -2278,17 +2278,20 @@
     "status": "final"
   },
   "401937102": {
-    "actual_winner": null,
+    "actual_winner": "Denver Nuggets",
+    "away_score": 102.0,
     "away_team": "Sacramento Kings",
-    "correct": null,
+    "checked_at": "2026-12-07T05:12:14.515953+00:00",
+    "correct": true,
     "estimated_probability": 0.6301,
     "game_id": "401937102",
     "game_time": "2026-12-07T02:00Z",
+    "home_score": 115.0,
     "home_team": "Denver Nuggets",
     "model": "recency-weighted-v2",
     "predicted_margin_home": 6.13,
     "predicted_winner": "Denver Nuggets",
     "saved_at": "2026-12-06T11:19:59.177474+00:00",
-    "status": "pending"
+    "status": "final"
   }
 }
