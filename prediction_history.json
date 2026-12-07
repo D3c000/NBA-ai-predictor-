@@ -2293,5 +2293,61 @@
     "predicted_winner": "Denver Nuggets",
     "saved_at": "2026-12-06T11:19:59.177474+00:00",
     "status": "final"
+  },
+  "401937103": {
+    "actual_winner": null,
+    "away_team": "Miami Heat",
+    "correct": null,
+    "estimated_probability": 0.5376,
+    "game_id": "401937103",
+    "game_time": "2026-12-08T00:00Z",
+    "home_team": "Indiana Pacers",
+    "model": "recency-weighted-v2",
+    "predicted_margin_home": -1.73,
+    "predicted_winner": "Miami Heat",
+    "saved_at": "2026-12-07T11:06:11.216382+00:00",
+    "status": "pending"
+  },
+  "401937104": {
+    "actual_winner": null,
+    "away_team": "Charlotte Hornets",
+    "correct": null,
+    "estimated_probability": 0.5567,
+    "game_id": "401937104",
+    "game_time": "2026-12-08T00:30Z",
+    "home_team": "Toronto Raptors",
+    "model": "recency-weighted-v2",
+    "predicted_margin_home": 2.62,
+    "predicted_winner": "Toronto Raptors",
+    "saved_at": "2026-12-07T11:06:11.216408+00:00",
+    "status": "pending"
+  },
+  "401937105": {
+    "actual_winner": null,
+    "away_team": "Brooklyn Nets",
+    "correct": null,
+    "estimated_probability": 0.6325,
+    "game_id": "401937105",
+    "game_time": "2026-12-08T01:00Z",
+    "home_team": "Chicago Bulls",
+    "model": "recency-weighted-v2",
+    "predicted_margin_home": 6.25,
+    "predicted_winner": "Chicago Bulls",
+    "saved_at": "2026-12-07T11:06:11.216422+00:00",
+    "status": "pending"
+  },
+  "401937106": {
+    "actual_winner": null,
+    "away_team": "Golden State Warriors",
+    "correct": null,
+    "estimated_probability": 0.5568,
+    "game_id": "401937106",
+    "game_time": "2026-12-08T01:00Z",
+    "home_team": "New Orleans Pelicans",
+    "model": "recency-weighted-v2",
+    "predicted_margin_home": 2.62,
+    "predicted_winner": "New Orleans Pelicans",
+    "saved_at": "2026-12-07T11:06:11.216434+00:00",
+    "status": "pending"
   }
 }
