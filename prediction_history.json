@@ -2346,17 +2346,20 @@
     "status": "final"
   },
   "401937106": {
-    "actual_winner": null,
+    "actual_winner": "Golden State Warriors",
+    "away_score": 120.0,
     "away_team": "Golden State Warriors",
-    "correct": null,
+    "checked_at": "2026-12-08T04:45:04.458739+00:00",
+    "correct": false,
     "estimated_probability": 0.5568,
     "game_id": "401937106",
     "game_time": "2026-12-08T01:00Z",
+    "home_score": 119.0,
     "home_team": "New Orleans Pelicans",
     "model": "recency-weighted-v2",
     "predicted_margin_home": 2.62,
     "predicted_winner": "New Orleans Pelicans",
     "saved_at": "2026-12-07T11:06:11.216434+00:00",
-    "status": "pending"
+    "status": "final"
   }
 }
