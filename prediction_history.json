@@ -2210,32 +2210,38 @@
     "status": "final"
   },
   "401937079": {
-    "actual_winner": null,
+    "actual_winner": "Boston Celtics",
+    "away_score": 111.0,
     "away_team": "Boston Celtics",
-    "correct": null,
+    "checked_at": "2026-12-09T10:01:59.174082+00:00",
+    "correct": false,
     "estimated_probability": 0.5333,
     "game_id": "401937079",
     "game_time": "2026-12-09T00:00Z",
+    "home_score": 97.0,
     "home_team": "Atlanta Hawks",
     "model": "recency-weighted-v2",
     "predicted_margin_home": 1.53,
     "predicted_winner": "Atlanta Hawks",
     "saved_at": "2026-12-08T11:43:14.978240+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401937080": {
-    "actual_winner": null,
+    "actual_winner": "San Antonio Spurs",
+    "away_score": 109.0,
     "away_team": "San Antonio Spurs",
-    "correct": null,
+    "checked_at": "2026-12-09T10:01:59.174082+00:00",
+    "correct": true,
     "estimated_probability": 0.5023,
     "game_id": "401937080",
     "game_time": "2026-12-09T02:30Z",
+    "home_score": 91.0,
     "home_team": "Memphis Grizzlies",
     "model": "recency-weighted-v2",
     "predicted_margin_home": -0.11,
     "predicted_winner": "San Antonio Spurs",
     "saved_at": "2026-12-08T11:43:14.978272+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401937096": {
     "actual_winner": "Houston Rockets",
