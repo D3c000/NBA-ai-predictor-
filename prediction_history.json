@@ -458,6 +458,20 @@
     "saved_at": "2026-12-05T11:25:01.996503+00:00",
     "status": "final"
   },
+  "401909456": {
+    "actual_winner": null,
+    "away_team": "San Antonio Spurs",
+    "correct": null,
+    "estimated_probability": 0.5223,
+    "game_id": "401909456",
+    "game_time": "2026-12-12T01:00Z",
+    "home_team": "Boston Celtics",
+    "model": "recency-weighted-v2",
+    "predicted_margin_home": 1.03,
+    "predicted_winner": "Boston Celtics",
+    "saved_at": "2026-12-12T00:50:36.574159+00:00",
+    "status": "pending"
+  },
   "401909949": {
     "actual_winner": "Boston Celtics",
     "away_score": 117.0,
