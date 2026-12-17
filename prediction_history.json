@@ -2411,32 +2411,38 @@
     "status": "pending"
   },
   "401910118": {
-    "actual_winner": null,
+    "actual_winner": "Charlotte Hornets",
+    "away_score": 86.0,
     "away_team": "LA Clippers",
-    "correct": null,
+    "checked_at": "2026-12-17T02:29:55.466141+00:00",
+    "correct": true,
     "estimated_probability": 0.6012,
     "game_id": "401910118",
     "game_time": "2026-12-17T00:00Z",
+    "home_score": 109.0,
     "home_team": "Charlotte Hornets",
     "model": "recency-weighted-v2",
     "predicted_margin_home": 4.72,
     "predicted_winner": "Charlotte Hornets",
     "saved_at": "2026-12-16T14:06:53.558844+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401910121": {
-    "actual_winner": null,
+    "actual_winner": "Cleveland Cavaliers",
+    "away_score": 130.0,
     "away_team": "Cleveland Cavaliers",
-    "correct": null,
+    "checked_at": "2026-12-17T02:29:55.466141+00:00",
+    "correct": false,
     "estimated_probability": 0.7657,
     "game_id": "401910121",
     "game_time": "2026-12-17T00:00Z",
+    "home_score": 112.0,
     "home_team": "Orlando Magic",
     "model": "recency-weighted-v2",
     "predicted_margin_home": 13.62,
     "predicted_winner": "Orlando Magic",
     "saved_at": "2026-12-16T14:06:53.558909+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401910127": {
     "actual_winner": null,
