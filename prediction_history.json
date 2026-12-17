@@ -2397,18 +2397,21 @@
     "status": "final"
   },
   "401910117": {
-    "actual_winner": null,
+    "actual_winner": "Boston Celtics",
+    "away_score": 114.0,
     "away_team": "Washington Wizards",
-    "correct": null,
+    "checked_at": "2026-12-17T08:47:28.354669+00:00",
+    "correct": true,
     "estimated_probability": 0.7514,
     "game_id": "401910117",
     "game_time": "2026-12-17T00:00Z",
+    "home_score": 119.0,
     "home_team": "Boston Celtics",
     "model": "recency-weighted-v2",
     "predicted_margin_home": 12.72,
     "predicted_winner": "Boston Celtics",
     "saved_at": "2026-12-16T14:06:53.558806+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401910118": {
     "actual_winner": "Charlotte Hornets",
@@ -2445,32 +2448,38 @@
     "status": "final"
   },
   "401910127": {
-    "actual_winner": null,
+    "actual_winner": "Oklahoma City Thunder",
+    "away_score": 102.0,
     "away_team": "Sacramento Kings",
-    "correct": null,
+    "checked_at": "2026-12-17T08:47:28.354669+00:00",
+    "correct": true,
     "estimated_probability": 0.6725,
     "game_id": "401910127",
     "game_time": "2026-12-17T01:00Z",
+    "home_score": 113.0,
     "home_team": "Oklahoma City Thunder",
     "model": "recency-weighted-v2",
     "predicted_margin_home": 8.28,
     "predicted_winner": "Oklahoma City Thunder",
     "saved_at": "2026-12-16T14:06:53.559031+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401910128": {
-    "actual_winner": null,
+    "actual_winner": "Houston Rockets",
+    "away_score": 111.0,
     "away_team": "Milwaukee Bucks",
-    "correct": null,
+    "checked_at": "2026-12-17T08:47:28.354669+00:00",
+    "correct": true,
     "estimated_probability": 0.7239,
     "game_id": "401910128",
     "game_time": "2026-12-17T01:30Z",
+    "home_score": 122.0,
     "home_team": "Houston Rockets",
     "model": "recency-weighted-v2",
     "predicted_margin_home": 11.08,
     "predicted_winner": "Houston Rockets",
     "saved_at": "2026-12-16T14:06:53.559048+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401937079": {
     "actual_winner": "Boston Celtics",
