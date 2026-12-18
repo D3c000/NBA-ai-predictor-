@@ -2516,18 +2516,21 @@
     "status": "final"
   },
   "401910132": {
-    "actual_winner": null,
+    "actual_winner": "Atlanta Hawks",
+    "away_score": 122.0,
     "away_team": "Atlanta Hawks",
-    "correct": null,
+    "checked_at": "2026-12-18T08:53:37.838582+00:00",
+    "correct": false,
     "estimated_probability": 0.5355,
     "game_id": "401910132",
     "game_time": "2026-12-18T02:00Z",
+    "home_score": 115.0,
     "home_team": "Denver Nuggets",
     "model": "recency-weighted-v2",
     "predicted_margin_home": 1.63,
     "predicted_winner": "Denver Nuggets",
     "saved_at": "2026-12-17T15:38:59.446075+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401937079": {
     "actual_winner": "Boston Celtics",
