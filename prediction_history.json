@@ -2482,32 +2482,38 @@
     "status": "final"
   },
   "401910130": {
-    "actual_winner": null,
+    "actual_winner": "Portland Trail Blazers",
+    "away_score": 108.0,
     "away_team": "Portland Trail Blazers",
-    "correct": null,
+    "checked_at": "2026-12-18T02:45:10.094064+00:00",
+    "correct": false,
     "estimated_probability": 0.6922,
     "game_id": "401910130",
     "game_time": "2026-12-18T00:00Z",
+    "home_score": 100.0,
     "home_team": "Indiana Pacers",
     "model": "recency-weighted-v2",
     "predicted_margin_home": 9.32,
     "predicted_winner": "Indiana Pacers",
     "saved_at": "2026-12-17T15:38:59.446025+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401910131": {
-    "actual_winner": null,
+    "actual_winner": "Philadelphia 76ers",
+    "away_score": 108.0,
     "away_team": "Dallas Mavericks",
-    "correct": null,
+    "checked_at": "2026-12-18T02:45:10.094064+00:00",
+    "correct": false,
     "estimated_probability": 0.6473,
     "game_id": "401910131",
     "game_time": "2026-12-18T00:00Z",
+    "home_score": 111.0,
     "home_team": "Philadelphia 76ers",
     "model": "recency-weighted-v2",
     "predicted_margin_home": -6.98,
     "predicted_winner": "Dallas Mavericks",
     "saved_at": "2026-12-17T15:38:59.446057+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401910132": {
     "actual_winner": null,
