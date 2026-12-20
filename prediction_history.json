@@ -2686,32 +2686,38 @@
     "status": "final"
   },
   "401910149": {
-    "actual_winner": null,
+    "actual_winner": "Brooklyn Nets",
+    "away_score": 102.0,
     "away_team": "Washington Wizards",
-    "correct": null,
+    "checked_at": "2026-12-20T23:34:34.418782+00:00",
+    "correct": true,
     "estimated_probability": 0.6072,
     "game_id": "401910149",
     "game_time": "2026-12-20T20:00Z",
+    "home_score": 105.0,
     "home_team": "Brooklyn Nets",
     "model": "recency-weighted-v2",
     "predicted_margin_home": 5.01,
     "predicted_winner": "Brooklyn Nets",
     "saved_at": "2026-12-20T11:11:47.044210+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401910150": {
-    "actual_winner": null,
+    "actual_winner": "Toronto Raptors",
+    "away_score": 106.0,
     "away_team": "Houston Rockets",
-    "correct": null,
+    "checked_at": "2026-12-20T23:34:34.418782+00:00",
+    "correct": false,
     "estimated_probability": 0.5951,
     "game_id": "401910150",
     "game_time": "2026-12-20T20:30Z",
+    "home_score": 108.0,
     "home_team": "Toronto Raptors",
     "model": "recency-weighted-v2",
     "predicted_margin_home": -4.43,
     "predicted_winner": "Houston Rockets",
     "saved_at": "2026-12-20T11:11:47.044242+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401910153": {
     "actual_winner": null,
