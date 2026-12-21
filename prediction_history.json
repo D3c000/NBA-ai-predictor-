@@ -2737,32 +2737,38 @@
     "status": "final"
   },
   "401910156": {
-    "actual_winner": null,
+    "actual_winner": "Boston Celtics",
+    "away_score": 115.0,
     "away_team": "Detroit Pistons",
-    "correct": null,
+    "checked_at": "2026-12-21T09:44:08.240555+00:00",
+    "correct": true,
     "estimated_probability": 0.6715,
     "game_id": "401910156",
     "game_time": "2026-12-21T01:00Z",
+    "home_score": 118.0,
     "home_team": "Boston Celtics",
     "model": "recency-weighted-v2",
     "predicted_margin_home": 8.22,
     "predicted_winner": "Boston Celtics",
     "saved_at": "2026-12-20T11:11:47.044356+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401910158": {
-    "actual_winner": null,
+    "actual_winner": "Indiana Pacers",
+    "away_score": 132.0,
     "away_team": "Indiana Pacers",
-    "correct": null,
+    "checked_at": "2026-12-21T09:44:08.240555+00:00",
+    "correct": true,
     "estimated_probability": 0.6316,
     "game_id": "401910158",
     "game_time": "2026-12-21T03:00Z",
+    "home_score": 124.0,
     "home_team": "LA Clippers",
     "model": "recency-weighted-v2",
     "predicted_margin_home": -6.2,
     "predicted_winner": "Indiana Pacers",
     "saved_at": "2026-12-20T11:11:47.044388+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401937079": {
     "actual_winner": "Boston Celtics",
