@@ -2720,18 +2720,21 @@
     "status": "final"
   },
   "401910153": {
-    "actual_winner": null,
+    "actual_winner": "Miami Heat",
+    "away_score": 107.0,
     "away_team": "Sacramento Kings",
-    "correct": null,
+    "checked_at": "2026-12-21T02:41:30.586720+00:00",
+    "correct": true,
     "estimated_probability": 0.687,
     "game_id": "401910153",
     "game_time": "2026-12-20T23:00Z",
+    "home_score": 119.0,
     "home_team": "Miami Heat",
     "model": "recency-weighted-v2",
     "predicted_margin_home": 9.04,
     "predicted_winner": "Miami Heat",
     "saved_at": "2026-12-20T11:11:47.044299+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401910156": {
     "actual_winner": null,
