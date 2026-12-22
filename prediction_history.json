@@ -2855,6 +2855,48 @@
     "saved_at": "2026-12-21T19:30:26.394087+00:00",
     "status": "final"
   },
+  "401910169": {
+    "actual_winner": null,
+    "away_team": "Toronto Raptors",
+    "correct": null,
+    "estimated_probability": 0.5356,
+    "game_id": "401910169",
+    "game_time": "2026-12-23T00:00Z",
+    "home_team": "Washington Wizards",
+    "model": "recency-weighted-v2",
+    "predicted_margin_home": -1.64,
+    "predicted_winner": "Toronto Raptors",
+    "saved_at": "2026-12-22T16:11:35.558166+00:00",
+    "status": "pending"
+  },
+  "401910170": {
+    "actual_winner": null,
+    "away_team": "Detroit Pistons",
+    "correct": null,
+    "estimated_probability": 0.5696,
+    "game_id": "401910170",
+    "game_time": "2026-12-23T01:00Z",
+    "home_team": "Oklahoma City Thunder",
+    "model": "recency-weighted-v2",
+    "predicted_margin_home": 3.22,
+    "predicted_winner": "Oklahoma City Thunder",
+    "saved_at": "2026-12-22T16:11:35.558194+00:00",
+    "status": "pending"
+  },
+  "401910171": {
+    "actual_winner": null,
+    "away_team": "Dallas Mavericks",
+    "correct": null,
+    "estimated_probability": 0.5294,
+    "game_id": "401910171",
+    "game_time": "2026-12-23T03:30Z",
+    "home_team": "Golden State Warriors",
+    "model": "recency-weighted-v2",
+    "predicted_margin_home": -1.35,
+    "predicted_winner": "Dallas Mavericks",
+    "saved_at": "2026-12-22T16:11:35.558209+00:00",
+    "status": "pending"
+  },
   "401937079": {
     "actual_winner": "Boston Celtics",
     "away_score": 111.0,
