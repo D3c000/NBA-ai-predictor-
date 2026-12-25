@@ -1,17 +1,20 @@
 {
   "401909097": {
-    "actual_winner": null,
+    "actual_winner": "San Antonio Spurs",
+    "away_score": 93.0,
     "away_team": "San Antonio Spurs",
-    "correct": null,
+    "checked_at": "2026-12-25T20:33:37.430977+00:00",
+    "correct": true,
     "estimated_probability": 0.5882,
     "game_id": "401909097",
     "game_time": "2026-12-25T17:00Z",
+    "home_score": 91.0,
     "home_team": "New York Knicks",
     "model": "recency-weighted-v2",
     "predicted_margin_home": -4.1,
     "predicted_winner": "San Antonio Spurs",
     "saved_at": "2026-12-25T15:04:09.250786+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401909098": {
     "actual_winner": null,
