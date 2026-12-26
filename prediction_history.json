@@ -17,18 +17,21 @@
     "status": "final"
   },
   "401909098": {
-    "actual_winner": null,
+    "actual_winner": "Boston Celtics",
+    "away_score": 85.0,
     "away_team": "Miami Heat",
-    "correct": null,
+    "checked_at": "2026-12-26T00:36:18.128808+00:00",
+    "correct": true,
     "estimated_probability": 0.6466,
     "game_id": "401909098",
     "game_time": "2026-12-25T19:30Z",
+    "home_score": 131.0,
     "home_team": "Boston Celtics",
     "model": "recency-weighted-v2",
     "predicted_margin_home": 6.95,
     "predicted_winner": "Boston Celtics",
     "saved_at": "2026-12-25T15:04:09.250814+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401909099": {
     "actual_winner": null,
