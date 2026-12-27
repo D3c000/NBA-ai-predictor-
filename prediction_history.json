@@ -3077,18 +3077,21 @@
     "status": "final"
   },
   "401910190": {
-    "actual_winner": null,
+    "actual_winner": "Brooklyn Nets",
+    "away_score": 110.0,
     "away_team": "New Orleans Pelicans",
-    "correct": null,
+    "checked_at": "2026-12-27T01:48:08.790173+00:00",
+    "correct": true,
     "estimated_probability": 0.6421,
     "game_id": "401910190",
     "game_time": "2026-12-26T23:00Z",
+    "home_score": 113.0,
     "home_team": "Brooklyn Nets",
     "model": "recency-weighted-v2",
     "predicted_margin_home": 6.72,
     "predicted_winner": "Brooklyn Nets",
     "saved_at": "2026-12-26T13:46:21.029163+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401910191": {
     "actual_winner": null,
