@@ -3162,18 +3162,21 @@
     "status": "final"
   },
   "401910195": {
-    "actual_winner": null,
+    "actual_winner": "Oklahoma City Thunder",
+    "away_score": 119.0,
     "away_team": "Oklahoma City Thunder",
-    "correct": null,
+    "checked_at": "2026-12-27T23:54:44.431340+00:00",
+    "correct": false,
     "estimated_probability": 0.6185,
     "game_id": "401910195",
     "game_time": "2026-12-27T20:30Z",
+    "home_score": 102.0,
     "home_team": "Houston Rockets",
     "model": "recency-weighted-v2",
     "predicted_margin_home": 5.56,
     "predicted_winner": "Houston Rockets",
     "saved_at": "2026-12-27T15:32:16.772524+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401910197": {
     "actual_winner": null,
