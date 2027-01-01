@@ -3485,32 +3485,38 @@
     "status": "final"
   },
   "401910227": {
-    "actual_winner": null,
+    "actual_winner": "Atlanta Hawks",
+    "away_score": 111.0,
     "away_team": "Milwaukee Bucks",
-    "correct": null,
+    "checked_at": "2027-01-01T00:12:09.527687+00:00",
+    "correct": true,
     "estimated_probability": 0.6737,
     "game_id": "401910227",
     "game_time": "2026-12-31T20:00Z",
+    "home_score": 128.0,
     "home_team": "Atlanta Hawks",
     "model": "recency-weighted-v2",
     "predicted_margin_home": 8.34,
     "predicted_winner": "Atlanta Hawks",
     "saved_at": "2026-12-31T11:28:11.706462+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401910228": {
-    "actual_winner": null,
+    "actual_winner": "Cleveland Cavaliers",
+    "away_score": 123.0,
     "away_team": "LA Clippers",
-    "correct": null,
+    "checked_at": "2027-01-01T00:12:09.527687+00:00",
+    "correct": true,
     "estimated_probability": 0.6648,
     "game_id": "401910228",
     "game_time": "2026-12-31T20:00Z",
+    "home_score": 135.0,
     "home_team": "Cleveland Cavaliers",
     "model": "recency-weighted-v2",
     "predicted_margin_home": 7.87,
     "predicted_winner": "Cleveland Cavaliers",
     "saved_at": "2026-12-31T11:28:11.706481+00:00",
-    "status": "pending"
+    "status": "final"
   },
   "401910231": {
     "actual_winner": null,
